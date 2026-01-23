@@ -1,0 +1,87 @@
+[
+  {
+    "reference": "Article 5",
+    "title": "Prohibited AI practices",
+    "risk_area": "Prohibited practices",
+    "summary": "Policies should prohibit unacceptable-risk AI practices including harmful manipulation, exploitative systems, certain biometric categorization, social scoring, and other practices banned by the EU AI Act.",
+    "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  },
+  {
+    "reference": "Articles 6-7",
+    "title": "High-risk AI classification",
+    "risk_area": "High-risk AI",
+    "summary": "Organizations should define how AI systems are assessed for high-risk status, including Annex III use cases and updates to classification rules.",
+    "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  },
+  {
+    "reference": "Article 9",
+    "title": "Risk management system",
+    "risk_area": "Risk management",
+    "summary": "High-risk AI systems require an iterative risk management system covering foreseeable risks, mitigations, testing, and residual risk evaluation.",
+    "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  },
+  {
+    "reference": "Article 10",
+    "title": "Data and data governance",
+    "risk_area": "Data governance",
+    "summary": "Training, validation, and testing data for high-risk AI should meet governance, quality, relevance, representativeness, and bias management expectations.",
+    "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  },
+  {
+    "reference": "Article 11",
+    "title": "Technical documentation",
+    "risk_area": "Documentation",
+    "summary": "High-risk AI systems require technical documentation sufficient to demonstrate conformity with EU AI Act requirements.",
+    "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  },
+  {
+    "reference": "Article 12",
+    "title": "Record-keeping and logging",
+    "risk_area": "Logging",
+    "summary": "High-risk AI systems should be designed with logging capabilities appropriate for traceability, monitoring, and accountability.",
+    "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  },
+  {
+    "reference": "Article 13",
+    "title": "Transparency and instructions for use",
+    "risk_area": "Transparency",
+    "summary": "High-risk AI systems must provide transparency and instructions enabling deployers to interpret outputs and use systems appropriately.",
+    "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  },
+  {
+    "reference": "Article 14",
+    "title": "Human oversight",
+    "risk_area": "Human oversight",
+    "summary": "Policies should require human oversight measures that prevent or minimize risks to health, safety, and fundamental rights.",
+    "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  },
+  {
+    "reference": "Article 15",
+    "title": "Accuracy, robustness, and cybersecurity",
+    "risk_area": "System quality",
+    "summary": "High-risk AI systems should meet appropriate levels of accuracy, robustness, cybersecurity, resilience, and error handling.",
+    "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  },
+  {
+    "reference": "Articles 50-52",
+    "title": "Transparency obligations for users and affected persons",
+    "risk_area": "Transparency",
+    "summary": "Organizations should disclose AI interactions, synthetic content, emotion recognition, biometric categorization, and related transparency matters where required.",
+    "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  },
+  {
+    "reference": "Articles 53-56",
+    "title": "General-purpose AI obligations",
+    "risk_area": "GPAI",
+    "summary": "Providers and deployers using general-purpose AI should address documentation, copyright policy, model information, systemic risk, and downstream use controls as applicable.",
+    "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  },
+  {
+    "reference": "Article 72",
+    "title": "Post-market monitoring",
+    "risk_area": "Monitoring",
+    "summary": "Providers of high-risk AI systems should maintain a post-market monitoring system and use operational data to manage continuing compliance.",
+    "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  }
+]
+
