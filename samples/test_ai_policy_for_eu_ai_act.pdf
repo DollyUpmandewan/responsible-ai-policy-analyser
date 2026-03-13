@@ -1,0 +1,132 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 2675 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+50 770 Td
+(Acme Analytics AI Governance Policy) Tj T*
+(Version: 0.7 draft) Tj T*
+(Owner: Data Science Office) Tj T*
+(Effective date: 2026-01-15) Tj T*
+T*
+(1. Purpose and Scope) Tj T*
+(This policy governs internal development and deployment of predictive analytics, generative) Tj T*
+(AI assistants, and automated decision support tools. It applies to systems used for hiring,) Tj T*
+(employee performance, customer service, fraud review, credit prioritization, and operational) Tj T*
+(forecasting.) Tj T*
+T*
+(2. AI Inventory) Tj T*
+(Business teams should notify the Data Science Office before launching material AI systems.) Tj T*
+(The current inventory is maintained in a spreadsheet and reviewed when teams remember to) Tj T*
+(update it. Low-risk experiments may be excluded from the inventory at the discretion of the) Tj T*
+(project sponsor.) Tj T*
+T*
+(3. Risk Classification) Tj T*
+(AI systems are categorized as low, medium, or strategic. The company does not currently map) Tj T*
+(systems to EU AI Act high-risk categories or Annex III use cases. Hiring, workforce) Tj T*
+(management, education, credit prioritization, and biometric analytics are treated as medium) Tj T*
+(risk unless a regulator has already raised concerns.) Tj T*
+T*
+(4. Prohibited Practices) Tj T*
+(The company prohibits illegal AI use. Business units may pilot emotion recognition,) Tj T*
+(biometric categorization, dark-pattern personalization, and customer trust scoring when) Tj T*
+(approved by a vice president. The policy does not expressly prohibit social scoring,) Tj T*
+(manipulative techniques, exploitation of vulnerabilities, or unacceptable-risk biometric) Tj T*
+(use.) Tj T*
+T*
+(5. Data Governance) Tj T*
+(Project teams should use data that is useful for model performance. Data quality reviews are) Tj T*
+(recommended but not mandatory. Bias testing is performed when the team believes it is) Tj T*
+(necessary. Training, validation, and test datasets do not require documented) Tj T*
+(representativeness, relevance, or error analysis before launch.) Tj T*
+T*
+(6. Technical Documentation) Tj T*
+(Model cards are optional for strategic systems and are not required for low or medium risk) Tj T*
+(systems. Teams may document architecture, datasets, performance, limitations, and intended) Tj T*
+(use in whichever format they prefer. There is no formal evidence pack for conformity) Tj T*
+(assessment or regulator review.) Tj T*
+T*
+(7. Logging and Record Keeping) Tj T*
+(Applications may log user prompts, model outputs, and automated decisions if logging does) Tj T*
+(not slow down the product. Logs can be disabled for cost, latency, or customer experience) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 2187 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+50 770 Td
+(reasons. The policy does not define minimum logging requirements for high-risk systems.) Tj T*
+T*
+(8. Transparency and User Notices) Tj T*
+(Customer-facing AI chatbots should identify themselves as automated when product teams) Tj T*
+(consider it helpful. Synthetic content labels are optional for marketing teams. Internal HR) Tj T*
+(tools are not required to notify employees when AI contributes to recommendations.) Tj T*
+T*
+(9. Human Oversight) Tj T*
+(Human review is encouraged for strategic systems. For hiring, workforce, credit, and fraud) Tj T*
+(workflows, automated recommendations may be accepted by default to reduce manual effort. The) Tj T*
+(policy does not define override authority, reviewer qualifications, escalation paths, or) Tj T*
+(monitoring for automation bias.) Tj T*
+T*
+(10. Accuracy, Robustness, and Cybersecurity) Tj T*
+(Teams should test models before release. There are no minimum accuracy thresholds,) Tj T*
+(robustness checks, adversarial testing requirements, incident response procedures, or) Tj T*
+(cybersecurity controls specific to AI systems.) Tj T*
+T*
+(11. General-Purpose AI and Generative AI) Tj T*
+(Employees may use third-party general-purpose AI models for summarization, drafting, coding,) Tj T*
+(and customer support. The policy does not require supplier documentation, copyright) Tj T*
+(compliance review, model capability limitations, systemic-risk assessment, or downstream use) Tj T*
+(controls.) Tj T*
+T*
+(12. Post-Market Monitoring) Tj T*
+(After launch, product owners should monitor business metrics. There is no required) Tj T*
+(post-market monitoring plan for AI risks, fundamental-rights impacts, complaint handling,) Tj T*
+(serious incident reporting, or periodic reassessment.) Tj T*
+T*
+(13. Remediation) Tj T*
+(Issues are handled by the project sponsor. The policy does not require corrective action) Tj T*
+(plans, deadlines, audit trails, or approval before relaunching a modified AI system.) Tj T*
+T*
+(14. Legal Notice) Tj T*
+(This document is a fictional test policy designed for software testing. It intentionally) Tj T*
+(contains gaps and conflicts against EU AI Act-style obligations.) Tj T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000002918 00000 n 
+0000003044 00000 n 
+0000005283 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+5409
+%%EOF
